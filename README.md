@@ -6,6 +6,12 @@ English
 A smart and calm Sudoku Progressive Web App (PWA) that runs completely in the browser with no internet connection required, supporting Arabic and English as well as light and dark themes.
 
 **Play live:** https://aiye777.github.io/calm-sudoku/
+<p align="center">
+  <img src="./preview-home.png" alt="Sudoku home screen" width="240" />
+  &nbsp;&nbsp;
+  <img src="./preview-game.png" alt="Sudoku game screen" width="240" />
+</p>
+
 
 ## Key Features
 
@@ -63,6 +69,12 @@ Arabic
 لعبة سودوكو بصيغة تطبيق ويب تقدمي (PWA)، تعمل بالكامل داخل المتصفح ودون الحاجة إلى إنترنت، وتدعم اللغتين العربية والإنجليزية والوضعين الفاتح والداكن.
 
 **العب مباشرةً:** https://aiye777.github.io/calm-sudoku/
+<p align="center">
+  <img src="./preview-home.png" alt="Sudoku home screen" width="240" />
+  &nbsp;&nbsp;
+  <img src="./preview-game.png" alt="Sudoku game screen" width="240" />
+</p>
+
 
 ## الميزات الرئيسية
 
