@@ -57,6 +57,10 @@ The game runs 100% locally with no external servers or tracking. Your saved game
 
 © 2026 [aiye777](https://github.com/aiye777) — Released under the [MIT License](./LICENSE). You are free to use, copy, modify, and share this project as long as you keep the original copyright and license notice. Sudoku rules themselves are public domain; this UI and generator were built independently.
 
+## Acknowledgments
+
+Developed with assistance from **Google Gemini** (`Gemini Helium`).
+
 ---
 
 Arabic
@@ -119,5 +123,10 @@ Arabic
 ## الترخيص والحقوق
 
 © 2026 [aiye777](https://github.com/aiye777) — المشروع منشور تحت [رخصة MIT](./LICENSE). يمكنك استخدامه ونسخه وتعديله ومشاركته بحرية بشرط الإبقاء على إشعار حقوق النشر والترخيص الأصلي. قواعد لعبة سودوكو نفسها ملكية عامة؛ وقد تم بناء الواجهة والخوارزمية بشكل مستقل.
+
+## شكر وتقدير
+
+تم تطوير هذا المشروع بمساعدة **Google Gemini** (`Gemini Helium`).
+
 
 </div>
