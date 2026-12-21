@@ -1,4 +1,3 @@
-# calm-sudoku
 English
 ---
 
